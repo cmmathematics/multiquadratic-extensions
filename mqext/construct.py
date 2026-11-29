@@ -246,7 +246,8 @@ def explicit_extension(K, T, bound=200):
     Witt's element (type II).
 
     If Proposition 4.3 gives nothing, falls back to :func:`block_search`
-    (products of up to three blocks with overlapping forms, as in Example 4.4).
+    (products of up to three blocks with overlapping forms, as in the example
+    over Q(sqrt 3, sqrt 7, sqrt 11) in Section 4.2).
 
     Returns ``(theta, q_theta, blocks used)``, or None if nothing is found.
     Both methods are only sufficient: K can admit T without such a product.
@@ -317,7 +318,8 @@ def available_blocks(K, bound=200):
 
 def block_search(K, T, max_blocks=3, bound=200):
     """Search products of at most ``max_blocks`` blocks whose form q_theta (the
-    sum of the block forms, Lemma 4.1) has type T, as in Example 4.4.
+    sum of the block forms, Lemma 4.1) has type T, as in the example over
+    Q(sqrt 3, sqrt 7, sqrt 11) in Section 4.2.
 
     Returns ``(theta, q_theta, blocks used)`` or None."""
     blocks = available_blocks(K, bound)
