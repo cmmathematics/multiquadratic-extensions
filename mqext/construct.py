@@ -1,4 +1,4 @@
-"""Explicit G-extensions K(sqrt(theta)) (Section 4.1 and Table 2 of the paper).
+"""Explicit G-extensions K(sqrt(theta)) (Section 4.1 and Table 1 of the paper).
 
 Elements of K are stored exactly, with rational coefficients, in the basis
 
@@ -137,7 +137,7 @@ def product(elements):
 
 
 # ----------------------------------------------------------------------------
-# Blocks (Lemma 4.2 and Witt's element (5))
+# Blocks (Lemma 4.2 and Witt's element (4))
 # ----------------------------------------------------------------------------
 
 def linear_form(K, delta):
@@ -196,7 +196,7 @@ def witt_matrices(a, b, bound=8):
 
 
 def witt_element(K, a, b, bound=8):
-    """Witt's element (5) for positive independent a, b with (-a,-b)_p = 1 for all
+    """Witt's element (4) for positive independent a, b with (-a,-b)_p = 1 for all
     odd p:  theta = 1 + p11/a sqrt a + p22/b sqrt b + p33/(ab) sqrt a sqrt b,
     with q_theta = l_a + l_b + l_a l_b (type II_1)."""
     if not (a > 0 and b > 0):
@@ -247,7 +247,7 @@ def explicit_extension(K, T, bound=200):
 
     If Proposition 4.3 gives nothing, falls back to :func:`block_search`
     (products of up to three blocks with overlapping forms, as in the example
-    over Q(sqrt 3, sqrt 7, sqrt 11) in Section 4.2).
+    over Q(sqrt 3, sqrt 7, sqrt 11) in Section 4.2(ii)).
 
     Returns ``(theta, q_theta, blocks used)``, or None if nothing is found.
     Both methods are only sufficient: K can admit T without such a product.
@@ -299,7 +299,7 @@ def explicit_extension(K, T, bound=200):
 
 def available_blocks(K, bound=200):
     """All blocks of K: (description, form, maker) for every C_4-block, every
-    D_8-block of a split pair and every Witt element (Lemma 4.2, equation (5))."""
+    D_8-block of a split pair and every Witt element (Lemma 4.2, equation (4))."""
     out = []
     n = K.n
     for a in range(1, 1 << n):
@@ -319,7 +319,7 @@ def available_blocks(K, bound=200):
 def block_search(K, T, max_blocks=3, bound=200):
     """Search products of at most ``max_blocks`` blocks whose form q_theta (the
     sum of the block forms, Lemma 4.1) has type T, as in the example over
-    Q(sqrt 3, sqrt 7, sqrt 11) in Section 4.2.
+    Q(sqrt 3, sqrt 7, sqrt 11) in Section 4.2(ii).
 
     Returns ``(theta, q_theta, blocks used)`` or None."""
     blocks = available_blocks(K, bound)
