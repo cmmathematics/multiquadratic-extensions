@@ -139,10 +139,11 @@ class MultiquadraticField:
     def in_W(self, q):
         return not self.violations(q)
 
-    # --- local data (Lemma 6.1) -------------------------------------------------
+    # --- local data (Lemma 6.3) -------------------------------------------------
 
     def local_data(self):
-        """Return (s_K, {p: (chi_p, f_p)}) as bit masks (Lemma 6.1)."""
+        """Return (s_K, {p: (chi_p, f_p)}) as bit masks, as in equation (9) and
+        Lemma 6.3 (see mqext.stats.field_rows for the resulting description of W_K)."""
         s = sum(1 << i for i, x in enumerate(self.d) if x < 0)
         data = {}
         for p in self.odd_primes:
