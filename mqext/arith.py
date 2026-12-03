@@ -1,7 +1,7 @@
 """Elementary arithmetic over Q: factorisation, Legendre and Hilbert symbols.
 
 Places of Q are written as the string ``"inf"`` (the real place) or as an odd
-prime ``p``.  The place 2 is never needed: by Hilbert reciprocity, equation (4)
+prime ``p``.  The place 2 is never needed: by Hilbert reciprocity, equation (3)
 of the paper, a product of Hilbert symbols that is 1 at every other place is
 also 1 at 2.
 """
