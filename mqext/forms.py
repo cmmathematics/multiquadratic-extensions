@@ -22,7 +22,7 @@ def parity(x):
 
 @dataclass(frozen=True, order=True)
 class FormType:
-    """One of the types I_m, II_m, III_m of the normal forms (3) in the paper."""
+    """One of the types I_m, II_m, III_m of the normal forms (2) in the paper."""
 
     family: str  # "I", "II" or "III"
     m: int
@@ -211,7 +211,7 @@ class QuadForm:
         return FormType("II" if self.normal_form().family == "II" else "I", m)
 
     def normal_form(self):
-        """Reduce q to a normal form (3).
+        """Reduce q to a normal form (2) (Theorem 2.4).
 
         Returns a :class:`NormalForm` with an adapted basis of V and the dual
         linear forms l_1, ..., l_t, so that
