@@ -1,4 +1,4 @@
-"""Quadratic and biquadratic fields: the classical cases (Corollary 3.6, Table 2).
+"""Quadratic and biquadratic fields: the classical cases (Corollary 3.6, Table 1).
 
 For each field, print which of C_4, D_8, Q_8 (and C_4 x C_2) occur, with
 generators, and an explicit element theta such that K(sqrt theta) is the
