@@ -126,12 +126,14 @@ def check_generators(K, T, gens):
 
 
 # ----------------------------------------------------------------------------
-# Obstruction sets (the entries "x_S" in the tables of Section 4.2)
+# Obstruction sets
 # ----------------------------------------------------------------------------
 
 def obstructions(K, limit=1 << 22):
     """For every type T not admitted by K, the minimal sets S of places such
     that the conditions at the places of S alone cannot be met simultaneously.
+    For example, Proposition 3.8 says that for n >= 3 the set {inf} is never
+    one of them.
 
     Returns ``{type: [S, ...]}`` with each S a tuple of places.  This
     enumerates all of Quad(V), i.e. 2^{n(n+1)/2} forms, so it is meant for
